@@ -1,198 +1,266 @@
 Placement Test – Pre-Intermediate Level (B1)
  Instructions for Students:
 - This test has 3 sections: Grammar, Vocabulary, and Reading.
-- Read each question carefully and choose the correct answer.
+- Read each question carefully and choose the correct answer (A, B or C).
 
-
-Part 1: Grammar (20 questions)
-1.1. I _____ to the gym every Saturday.
-A) go
-B) going
-C) gone
-D) goes
-2.2. He _____ lunch when I called.
-A) had
-B) is having
-C) was having
-D) has
-3.3. If it rains, we _____ at home.
-A) stay
-B) will stay
-C) would stay
-D) stayed
-4.4. She _____ in London for five years.
-A) lives
-B) lived
-C) has lived
-D) was living
-5.5. I have never _____ sushi before.
-A) eat
-B) ate
-C) eaten
-D) eating
-6.6. My brother _____ a new car last week.
-A) buys
-B) bought
-C) has bought
-D) buy
-7.7. _____ you ever been to Italy?
-A) Are
-B) Did
-C) Have
-D) Do
-8.8. She _____ when the phone rang.
-A) slept
-B) was sleeping
-C) is sleeping
-D) sleeps
-9.9. What _____ if you lost your passport?
-A) will you do
-B) do you do
-C) would you do
-D) did you do
-10.10. We _____ go to the cinema, but now we watch movies at home.
-A) are used to
-B) used to
-C) use to
-D) were
-11.11. The film _____ when we arrived.
-A) already started
-B) had already started
-C) was already starting
-D) has already started
-12.12. If I _____ enough money, I would buy a car.
-A) have
-B) had
-C) would have
-D) will have
-13.13. He asked me if I _____ the news.
-A) saw
-B) see
-C) had seen
-D) seen
-14.14. They _____ their homework before dinner.
-A) finished
-B) had finished
-C) were finishing
-D) finish
-15.15. She speaks English _____ than I do.
-A) good
-B) well
-C) better
-D) best
-16.16. The teacher told us _____ noise.
-A) not make
-B) not to make
-C) don't make
-D) to not make
-17.17. This is the book _____ I told you about.
-A) who
-B) which
-C) what
-D) where
-18.18. I remember _____ to that place last year.
-A) go
-B) went
-C) going
-D) gone
-19.19. She had her hair _____ yesterday.
-A) cut
-B) cutting
-C) cuts
-D) to cut
-20.20. He suggested _____ to the museum.
-A) go
-B) going
-C) to go
-D) gone
-
-Part 2: Vocabulary (5 questions)
-21.21. The meeting was very _____ – we learned a lot.
-A) bored
-B) informative
-C) tired
-D) confusing
-22.22. He is very _____ – he always finishes work on time.
-A) reliable
-B) lazy
-C) late
-D) rude
-23.23. My laptop isn't working. I need to _____ it repaired.
-A) get
-B) take
-C) make
-D) fix
-24.24. The opposite of 'expensive' is _____.
-A) cheap
-B) rich
-C) low
-D) free
-25.25. If you're sick, you should see a _____.
-A) dentist
-B) pharmacist
-C) doctor
-D) teacher
-
-
-Part 3: Reading Comprehension (5 questions)
+Part 1: Grammar (25 questions)
+1.1. I _____ live in a small village when I was a child.
+A) use to
+B) used to
+C) am used to
+2.2. By the time we arrived at the cinema, the film _____.
+A) started
+B) had started
+C) was starting
+3.3. She looks exhausted. She _____ for five hours straight without a break.
+A) studied
+B) has studied
+C) has been studying
+4.4. If I _____ rich, I would travel around the world.
+A) am
+B) were
+C) will be
+5.5. I wish I _____ more time to read books every day.
+A) have
+B) had
+C) will have
+6.6. All the lights are on in the house. They _____ be at home.
+A) must
+B) can't
+C) might not
+7.7. This bridge _____ in 1890 by a famous engineer.
+A) built
+B) was built
+C) is building
+8.8. A doctor is a person _____ helps sick people.
+A) which
+B) who
+C) whose
+9.9. This is the book _____ I told you about yesterday.
+A) who
+B) which
+C) where
+10.10. When I was at school, we _____ wear a uniform every day.
+A) have to
+B) had to
+C) must
+11.11. She said she _____ tired after the long trip.
+A) is
+B) was
+C) will be
+12.12. He asked me where _____ last weekend.
+A) I went
+B) did I go
+C) do I go
+13.13. You're from Tashkent, _____?
+A) aren't you
+B) isn't you
+C) don't you
+14.14. I really enjoy _____ to jazz music.
+A) listen
+B) listening
+C) to listen
+15.15. _____ it was raining heavily, we went out for a walk.
+A) Because
+B) Although
+C) However
+16.16. The house was completely quiet. Everyone _____ already gone to bed.
+A) was
+B) had
+C) has
+17.17. Yesterday the phone line was so bad that I _____ hear what my mother said.
+A) can't
+B) didn't
+C) couldn't
+18.18. He said he _____ call me the next day, but he never did.
+A) will
+B) would
+C) calls
+19.19. These shoes _____ in Italy.
+A) make
+B) are made
+C) is made
+20.20. I live in a city _____ has over five million people.
+A) who
+B) which
+C) where
+21.21. I won't come to the party _____ you invite me personally.
+A) unless
+B) if
+C) when
+22.22. We haven't finished the big project _____.
+A) just
+B) already
+C) yet
+23.23. I'm quite good at _____ chess with my friends.
+A) play
+B) playing
+C) to play
+24.24. _____ he was very tired, he kept working late into the night.
+A) Despite
+B) Although
+C) Because
+25.25. He hasn't finished his homework yet, _____ he?
+A) has
+B) hasn't
+C) doesn't
+Part 2: Vocabulary (15 questions)
+26.26. She _____ her promise and didn't come to the party.
+A) broke
+B) made
+C) kept
+27.27. I'd like to _____ you that the meeting has been cancelled.
+A) say
+B) tell
+C) speak
+28.28. If you work hard, you'll _____ your goal in the end.
+A) arrive
+B) reach
+C) get
+29.29. The accident _____ because the driver was very tired.
+A) happened
+B) became
+C) went
+30.30. She _____ her mobile phone in the taxi last night and can't find it.
+A) lost
+B) missed
+C) failed
+31.31. Let me _____ out of the window to see the view.
+A) look
+B) see
+C) watch
+32.32. We need to _____ to our plan — no last-minute changes.
+A) stick
+B) hold
+C) stay
+33.33. The teacher asked us to _____ in the forms before the lesson.
+A) fill
+B) write
+C) put
+34.34. He's trying to _____ a difficult decision about his career.
+A) make
+B) take
+C) do
+35.35. The film was _____ of action from start to finish.
+A) full
+B) crowded
+C) wide
+36.36. If you don't know the exact answer, take a _____.
+A) guess
+B) try
+C) decide
+37.37. She clearly _____ her opinion on every single topic at dinner.
+A) says
+B) tells
+C) expresses
+38.38. I was completely _____ by the end of the long day at work.
+A) exhausting
+B) exhausted
+C) exhaust
+39.39. The president _____ a long speech at the opening ceremony.
+A) made
+B) said
+C) spoke
+40.40. We had a serious _____ about politics at dinner last night.
+A) argue
+B) argument
+C) argued
+Part 3: Reading (10 questions)
 Read the passage below and answer the questions.
-
-Laura recently started a new job in a marketing company. She works from 9 a.m. to 5 p.m., and although it is tiring at times, she enjoys the creativity of the work. Her team is supportive, and she has learned a lot in just a few months. On weekends, Laura likes to relax by going hiking or reading books. She believes that balancing work and leisure is important for staying healthy and productive.
-26.26. What is Laura's job?
-A) Sales assistant
-B) Teacher
-C) Marketing employee
-D) Designer
-27.27. What does Laura like about her job?
-A) The salary
-B) The location
-C) The creativity
-D) The hours
-28.28. How does Laura feel about her team?
-A) They are lazy
-B) They are supportive
-C) They are boring
-D) They are strict
-29.29. What does she do on weekends?
-A) Works more
-B) Travels abroad
-C) Goes hiking or reads
-D) Visits family
-30.30. Why is work-life balance important to her?
-A) For health and productivity
-B) For more money
-C) To meet friends
-D) To get a promotion
-
-
+A NEW LIFE IN JAPAN
+Three years ago, Maria made the biggest decision of her life. She left her hometown in Spain and moved to Tokyo to work for an international company. At first, she was very excited, but after a few weeks, she started to feel homesick.
+The hardest part was the language. Maria had studied some Japanese before moving, but she soon realised that textbook Japanese is very different from the Japanese people actually speak. In the first month, she often felt lost. She couldn't read menus in restaurants and sometimes got on the wrong train.
+Slowly, however, she adapted. She joined a language school and made friends from many different countries. Her Japanese colleagues were patient and often invited her to lunch. By the end of her first year, she could have simple conversations in Japanese.
+Maria has been in Tokyo for three years now. She still misses her family, but she has started to feel at home. She shares an apartment with a Japanese friend called Yumi, who teaches her new words and expressions every day. Maria is also teaching Yumi some Spanish in return.
+Maria's parents came to visit her last summer. They loved Tokyo but found it very different from Spain. They asked Maria when she was coming back. She told them she wasn't sure. For now, Japan is home.
+41.41. Maria moved to Japan five years ago.
+A) True
+B) False
+C) Not given
+42.42. She moved to Tokyo because of her job.
+A) True
+B) False
+C) Not given
+43.43. She had studied some Japanese before moving.
+A) True
+B) False
+C) Not given
+44.44. She could understand Japanese perfectly on arrival.
+A) True
+B) False
+C) Not given
+45.45. Her Japanese colleagues taught her the language in formal classes.
+A) True
+B) False
+C) Not given
+46.46. Maria lives alone in her apartment.
+A) True
+B) False
+C) Not given
+47.47. Maria is teaching Yumi Spanish.
+A) True
+B) False
+C) Not given
+48.48. Maria's parents live in Tokyo.
+A) True
+B) False
+C) Not given
+49.49. Her parents want her to return to Spain.
+A) True
+B) False
+C) Not given
+50.50. Maria has decided to live in Japan permanently.
+A) True
+B) False
+C) Not given
 Answer Key – Pre-Intermediate Level
-1. A
-2. C
-3. B
-4. C
-5. C
-6. B
-7. C
+1. B
+2. B
+3. C
+4. B
+5. B
+6. A
+7. B
 8. B
-9. C
+9. B
 10. B
 11. B
-12. B
-13. C
+12. A
+13. A
 14. B
-15. C
+15. B
 16. B
-17. B
-18. C
-19. A
+17. C
+18. B
+19. B
 20. B
-21. B
-22. A
-23. A
-24. A
-25. C
-26. C
-27. C
+21. A
+22. C
+23. B
+24. B
+25. A
+26. A
+27. B
 28. B
-29. C
+29. A
 30. A
+31. A
+32. A
+33. A
+34. A
+35. A
+36. A
+37. C
+38. B
+39. A
+40. B
+41. B
+42. A
+43. A
+44. B
+45. C
+46. B
+47. A
+48. B
+49. A
+50. C

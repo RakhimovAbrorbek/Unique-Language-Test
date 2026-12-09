@@ -1,192 +1,266 @@
 Placement Test – Beginner Level (A1)
  Instructions for Students:
 - This test has 3 sections: Grammar, Vocabulary, and Reading.
-- Read each question carefully and choose the correct answer.
+- Read each question carefully and choose the correct answer (A, B or C).
 
-Part 1: Grammar (20 questions)
-1.1. This _____ my friend, John.
-A) are
-B) is
-C) am
-D) be
-2.2. I _____ a student.
-A) is
-B) be
-C) am
-D) are
-3.3. What _____ your name?
-A) is
-B) are
-C) am
-D) be
-4.4. This is _____ apple.
-A) a
-B) an
-C) the
-D) any
-5.5. _____ you from Uzbekistan?
-A) Do
-B) Is
-C) Are
-D) Am
-6.6. My brother _____ in Tashkent.
-A) live
-B) lives
-C) living
-D) is live
-7.7. I have _____ orange bag.
-A) a
-B) an
-C) the
-D) some
-8.8. They _____ at school now.
-A) is
-B) be
-C) are
-D) am
-9.9. I _____ like coffee.
-A) don't
-B) doesn't
-C) am not
-D) not
-10.10. _____ old are you?
-A) Who
-B) What
-C) How
-D) When
-11.11. She _____ a doctor.
-A) is
-B) are
-C) am
-D) be
-12.12. We _____ in a small town.
-A) lives
-B) live
-C) living
-D) are live
-13.13. _____ is your favorite color?
-A) How
-B) What
-C) When
-D) Who
-14.14. I _____ a dog and a cat.
-A) has
-B) haves
-C) have
-D) having
-15.15. There _____ a book on the table.
-A) is
-B) are
-C) am
-D) be
-16.16. My parents _____ at home.
-A) is
-B) are
-C) am
-D) be
-17.17. We _____ go to school on Sundays.
-A) don't
-B) doesn't
-C) not
-D) aren't
-18.18. _____ your brother play football?
-A) Do
-B) Is
-C) Does
-D) Are
-19.19. I can _____ English.
-A) to speak
-B) speaking
-C) speak
-D) speaks
-20.20. The books _____ on the desk.
-A) is
-B) are
-C) am
-D) be
-Part 2: Vocabulary (5 questions)
-21.21. Choose the correct word: I always _____ breakfast at 8:00.
-A) have
-B) do
-C) take
-D) eat
-22.22. Choose the correct word: She wears a _____ on her wrist to check the time.
-A) necklace
-B) ring
-C) watch
-D) earring
-23.23. Choose the correct word: A _____ is a place where you can buy medicine.
-A) bakery
-B) pharmacy
-C) bank
-D) school
-24.24. Choose the correct word: My favorite _____ is pizza.
-A) animal
-B) fruit
-C) food
-D) color
-25.25. Choose the correct word: The opposite of 'cold' is _____.
-A) cool
-B) hot
-C) warm
-D) fresh
-Part 3: Reading Comprehension (5 questions)
+Part 1: Grammar (25 questions)
+1.1. My name _____ Ali.
+A) am
+B) is
+C) are
+2.2. They _____ from Russia. They are from Uzbekistan.
+A) isn't
+B) aren't
+C) am not
+3.3. _____ is my brother, Bekzod.
+A) This
+B) These
+C) Those
+4.4. I eat _____ apple every morning for breakfast.
+A) a
+B) an
+C) some
+5.5. I have three _____ in my bag.
+A) book
+B) books
+C) bookes
+6.6. This is _____ bag, not yours. Please give it back.
+A) my
+B) me
+C) I
+7.7. They _____ a new car. It's red.
+A) have got
+B) has got
+C) is got
+8.8. My sister _____ in a small shop in the city.
+A) work
+B) works
+C) working
+9.9. He _____ like coffee. He never drinks it.
+A) don't
+B) doesn't
+C) isn't
+10.10. The English lesson starts _____ 9 o'clock.
+A) at
+B) in
+C) on
+11.11. I _____ eat breakfast at seven o'clock.
+A) usually
+B) usuall
+C) use
+12.12. "_____ you swim 100 metres?" "No, I never learned how."
+A) Do
+B) Can
+C) Are
+13.13. _____ many books on the shelf in my room.
+A) There is
+B) There are
+C) It is
+14.14. I don't have _____ sugar at home.
+A) some
+B) any
+C) a
+15.15. Yesterday I _____ to the park with my friends.
+A) go
+B) went
+C) going
+16.16. The pen is _____ the table. Please pass it to me.
+A) on
+B) at
+C) over
+17.17. _____ people are there in your family?
+A) How much
+B) How many
+C) How long
+18.18. Look! The baby _____ right now. Can you hear her?
+A) cries
+B) is crying
+C) cry
+19.19. We _____ at home yesterday evening.
+A) was
+B) were
+C) are
+20.20. She _____ to the party last Saturday.
+A) goed
+B) going
+C) went
+21.21. _____ you watch TV yesterday evening?
+A) Did
+B) Do
+C) Are
+22.22. I _____ playing football at the weekend.
+A) like
+B) likes
+C) am like
+23.23. This is _____ book, not mine.
+A) Ali
+B) Ali's
+C) of Ali
+24.24. There are many _____ in the park today.
+A) childs
+B) children
+C) childrens
+25.25. She has a _____.
+A) red new car
+B) new red car
+C) new car red
+Part 2: Vocabulary (15 questions)
+26.26. My mother's sister is my _____.
+A) uncle
+B) aunt
+C) cousin
+27.27. The sky is _____ on a clear summer day.
+A) green
+B) blue
+C) brown
+28.28. I _____ up at seven o'clock every day.
+A) get
+B) make
+C) do
+29.29. We write with a _____.
+A) pen
+B) chair
+C) door
+30.30. The day after Monday is _____.
+A) Sunday
+B) Tuesday
+C) Friday
+31.31. I'm hungry. Let's eat some _____.
+A) water
+B) bread
+C) music
+32.32. A person who teaches children is a _____.
+A) student
+B) doctor
+C) teacher
+33.33. In winter I wear a _____ on my head.
+A) hat
+B) shoe
+C) shirt
+34.34. There are many pictures _____ the wall of my room.
+A) in
+B) on
+C) under
+35.35. "Where are you from?" "I'm from Uzbekistan. I am _____."
+A) Uzbekistan
+B) Uzbek
+C) Uzbeki
+36.36. "How old are you?" "I'm twenty _____ old."
+A) year
+B) years
+C) ages
+37.37. We cook food in the _____.
+A) kitchen
+B) bedroom
+C) bathroom
+38.38. A person who drives cars as a job is a _____.
+A) doctor
+B) driver
+C) nurse
+39.39. In December and January, the weather in Uzbekistan is very _____. There's often snow.
+A) hot
+B) cold
+C) dry
+40.40. Seven plus three is _____.
+A) eleven
+B) ten
+C) twelve
+Part 3: Reading (10 questions)
 Read the passage below and answer the questions.
-
-My name is Sarah. I am 10 years old and I live in a small town. Every day I go to school with my best friend, Anna. We like our teacher and we love to learn English. After school, we play in the park and do our homework together.
-26.26. How old is Sarah?
-A) 8
-B) 9
-C) 10
-D) 11
-27.27. Where does Sarah live?
-A) In a city
-B) In a big town
-C) In a small town
-D) In a village
-28.28. Who is Sarah's best friend?
-A) Mary
-B) Anna
-C) Jane
-D) Emma
-29.29. What subject do they love?
-A) Math
-B) Science
-C) English
-D) History
-30.30. What do Sarah and Anna do after school?
-A) Watch TV
-B) Go to the library
-C) Play and do homework
-D) Visit family
+MY FRIEND DILSHOD
+Hello. My name is Nilufar. I am seventeen years old and I am from Tashkent. I have a best friend. His name is Dilshod.
+Dilshod is eighteen years old. He is from Samarkand, but now he lives in Tashkent with his family. He has got one sister and two brothers. His father is a teacher at a school, and his mother is a doctor at a hospital.
+Dilshod is a university student. He goes to the university in the morning and comes home in the afternoon. In the evening, he helps his mother in the kitchen. They cook dinner together.
+Dilshod likes football and books. On Saturdays, he plays football with his friends in the park. On Sundays, he reads books at home. He does not watch TV very much.
+Next year, Dilshod wants to study in England. He studies English every day.
+41.41. Nilufar is eighteen years old.
+A) True
+B) False
+C) Not given
+42.42. Dilshod is from Samarkand.
+A) True
+B) False
+C) Not given
+43.43. Dilshod has got one brother.
+A) True
+B) False
+C) Not given
+44.44. His mother works at a school.
+A) True
+B) False
+C) Not given
+45.45. Dilshod is a university student.
+A) True
+B) False
+C) Not given
+46.46. He plays football every day of the week.
+A) True
+B) False
+C) Not given
+47.47. He has a private English teacher.
+A) True
+B) False
+C) Not given
+48.48. Dilshod does not watch much TV.
+A) True
+B) False
+C) Not given
+49.49. Dilshod wants to work in England next year.
+A) True
+B) False
+C) Not given
+50.50. Nilufar wants to study abroad.
+A) True
+B) False
+C) Not given
 Answer Key – Beginner Level
 1. B
-2. C
+2. B
 3. A
 4. B
-5. C
-6. B
-7. B
-8. C
-9. A
-10. C
+5. B
+6. A
+7. A
+8. B
+9. B
+10. A
 11. A
 12. B
 13. B
-14. C
-15. A
-16. B
-17. A
-18. C
-19. C
-20. B
+14. B
+15. B
+16. A
+17. B
+18. B
+19. B
+20. C
 21. A
-22. C
+22. A
 23. B
-24. C
+24. B
 25. B
-26. C
-27. C
-28. B
-29. C
-30. C
+26. B
+27. B
+28. A
+29. A
+30. B
+31. B
+32. C
+33. A
+34. B
+35. B
+36. B
+37. A
+38. B
+39. B
+40. B
+41. B
+42. A
+43. B
+44. B
+45. A
+46. B
+47. C
+48. A
+49. B
+50. C

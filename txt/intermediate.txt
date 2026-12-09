@@ -1,196 +1,267 @@
 Placement Test – Intermediate Level (B1+/B2)
-📝Instructions for Students:
+ Instructions for Students:
 - This test has 3 sections: Grammar, Vocabulary, and Reading.
-- Read each question carefully and choose the correct answer.
+- Read each question carefully and choose the correct answer (A, B or C).
 
-
-Part 1: Grammar (20 questions)
-1.1. By the time we arrived, the movie _____ already started.
-A) has
-B) had
-C) was
-D) have
-2.2. If I _____ more time, I would take up painting.
-A) have
-B) had
-C) will have
-D) would have
-3.3. He said that he _____ the report the day before.
-A) has finished
-B) finished
-C) had finished
-D) was finishing
-4.4. This is the restaurant _____ we had dinner last week.
-A) where
-B) who
-C) which
-D) when
-5.5. I wish I _____ better at math.
-A) am
-B) was
-C) were
-D) be
-6.6. The project _____ by the time the manager arrives.
-A) will be completed
-B) has completed
-C) completes
-D) completed
-7.7. She acts as if she _____ everything.
-A) knows
-B) knew
-C) has known
-D) is knowing
-8.8. Hardly _____ arrived when the meeting started.
-A) he
-B) had he
-C) did he
-D) has he
-9.9. Not only _____ excellent grades, but he also plays the violin.
-A) he gets
-B) does he get
-C) he is getting
-D) got he
-10.10. I would rather you _____ here on time tomorrow.
-A) are
-B) will be
-C) were
-D) be
-11.11. If I _____ you, I wouldn't do that.
-A) am
-B) were
-C) was
-D) will be
-12.12. It's time we _____ leaving.
-A) start
-B) started
-C) will start
-D) had started
-13.13. She refused _____ the door.
-A) opening
-B) to open
-C) open
-D) opened
-14.14. He was accused _____ cheating in the exam.
-A) to
-B) for
-C) of
-D) on
-15.15. There's no point _____ to him now.
-A) to talk
-B) talking
-C) talk
-D) to talking
-16.16. The book, _____ was written in 1998, became a bestseller.
-A) which
-B) that
-C) who
-D) when
-17.17. Neither the teacher nor the students _____ ready.
-A) is
-B) are
-C) was
-D) be
-18.18. You should have _____ the instructions more carefully.
-A) read
-B) readed
-C) reads
-D) reading
-19.19. She's used to _____ early.
-A) get up
-B) getting up
-C) gets up
-D) got up
-20.20. I'd rather not _____ about it now.
-A) talk
-B) talking
-C) to talk
-D) talked
-Part 2: Vocabulary (5 questions)
-21.21. The weather was so _____ that we stayed inside all day.
-A) delicious
-B) dull
-C) spicy
-D) noisy
-22.22. He has a very _____ attitude – he always sees the bright side.
-A) pessimistic
-B) positive
-C) lazy
-D) aggressive
-23.23. They decided to _____ the event due to bad weather.
-A) cancel
-B) erase
-C) delete
-D) dismiss
-24.24. She's very _____ – she gets along with everyone.
-A) sociable
-B) social
-C) society
-D) solid
-25.25. A _____ is someone who starts a business.
-A) founder
-B) manager
-C) entrepreneur
-D) worker
-
-Part 3: Reading Comprehension (5 questions)
+Part 1: Grammar (25 questions)
+1.1. She was exhausted. She _____ in the garden since 8am that morning.
+A) worked
+B) had worked
+C) had been working
+2.2. When I finally arrived, they _____ dinner for over an hour already.
+A) had
+B) were having
+C) had been having
+3.3. I'm still not _____ this cold weather, even after six months here.
+A) used to
+B) use to
+C) using to
+4.4. This time tomorrow, I _____ on the beach in Antalya.
+A) will lie
+B) will be lying
+C) will have lain
+5.5. By the end of this year, we _____ in this house for ten years.
+A) will live
+B) will have lived
+C) are living
+6.6. He didn't answer his phone. He _____ busy with the meeting.
+A) must be
+B) must have been
+C) could be
+7.7. You _____ me. I would have helped you move house.
+A) should call
+B) should have called
+C) must call
+8.8. I _____ bought any bread — there was already some at home.
+A) needn't
+B) needn't have
+C) didn't need to
+9.9. I wish I _____ harder for that exam. I failed it badly.
+A) studied
+B) had studied
+C) would study
+10.10. If I _____ earlier, I would have caught the last bus home.
+A) left
+B) had left
+C) would leave
+11.11. The report _____ by Friday — you don't need to worry about it.
+A) will finish
+B) will have been finished
+C) will have finished
+12.12. It _____ that the company will close three of its factories.
+A) is saying
+B) is said
+C) says
+13.13. I really need to _____ my car _____ before the long drive tomorrow.
+A) have / repaired
+B) have / repair
+C) have repaired / —
+14.14. The woman _____ in the corner is my aunt from Bukhara.
+A) sitting
+B) sits
+C) who sit
+15.15. I'll never forget _____ Paris for the first time at the age of twelve.
+A) to visit
+B) visiting
+C) visit
+16.16. I haven't seen her _____ 2020 — I really miss her a lot.
+A) for
+B) since
+C) ago
+17.17. If they _____ at home, they would answer their phone immediately.
+A) am
+B) was
+C) were
+18.18. Not only _____ she speak French, but she also speaks Russian fluently.
+A) does
+B) do
+C) is
+19.19. The sooner we leave the house, _____ we'll arrive.
+A) the quicker
+B) quicker
+C) more quickly
+20.20. He is said _____ a self-made millionaire by the age of thirty.
+A) to be
+B) is
+C) being
+21.21. The man _____ passport was stolen is at the police station.
+A) who
+B) whose
+C) which
+22.22. I regret _____ her the truth — I should have been honest with her.
+A) not telling
+B) not to tell
+C) not told
+23.23. It's about time you _____ a clear decision about this.
+A) make
+B) made
+C) will make
+24.24. He failed the test _____ having studied for weeks and weeks.
+A) in spite of
+B) although
+C) however
+25.25. _____ the heavy traffic, we still arrived on time for the meeting.
+A) Despite
+B) Although
+C) However
+Part 2: Vocabulary (15 questions)
+26.26. The CEO made a bold _____ to expand into the Asian market.
+A) decision
+B) deciding
+C) decide
+27.27. The project is behind schedule; we urgently need to _____ a solution.
+A) come up with
+B) bring up
+C) take up
+28.28. Her presentation was so _____ that the whole room applauded.
+A) impressive
+B) impression
+C) impress
+29.29. The researchers _____ a thorough review of all the available data.
+A) made
+B) did
+C) conducted
+30.30. I'd rather you _____ anything to anyone about what happened last night.
+A) don't say
+B) didn't say
+C) won't say
+31.31. He takes after his father in both _____ and personality.
+A) appearance
+B) look
+C) face
+32.32. I had to _____ myself to the possibility of not getting promoted.
+A) resign
+B) retire
+C) accept
+33.33. The limited data _____ that further research is needed before any firm conclusion.
+A) proves
+B) suggests
+C) tells
+34.34. After months of negotiation, the two sides finally reached an _____.
+A) agree
+B) agreement
+C) agreeable
+35.35. His rude behaviour at the meeting was completely _____.
+A) unacceptable
+B) accepting
+C) acceptable
+36.36. We need to carefully _____ the situation before making any big decisions.
+A) consider
+B) consist
+C) convince
+37.37. She made a strong _____ to improve customer service standards.
+A) commit
+B) commitment
+C) committing
+38.38. The documentary provided fascinating _____ into ancient Egyptian culture.
+A) insights
+B) outsights
+C) sights
+39.39. The report _____ several important issues that need addressing soon.
+A) raises
+B) rises
+C) raising
+40.40. Please _____ from using mobile phones during the ceremony.
+A) stop
+B) refrain
+C) prevent
+Part 3: Reading (10 questions)
 Read the passage below and answer the questions.
-
-In recent years, online education has become increasingly popular. With the rise of technology and internet access, more and more students are choosing to study online instead of attending traditional schools. Online learning offers flexibility, a variety of courses, and often lower costs. However, it also requires strong self-discipline and motivation, which can be challenging for some learners.
-26.26. What is becoming more popular?
-A) Traditional schools
-B) Online education
-C) Private tutors
-D) Home schooling
-27.27. Why do students prefer online learning?
-A) It is more difficult
-B) It has more exams
-C) It offers flexibility
-D) It is faster
-28.28. What is one benefit of online learning?
-A) Expensive fees
-B) Better teachers
-C) Fewer courses
-D) Lower costs
-29.29. What is a challenge of online learning?
-A) Too many books
-B) Lack of motivation
-C) High cost
-D) Limited subjects
-30.30. What helps online students succeed?
-A) Strong self-discipline
-B) Easy questions
-C) Fast internet
-D) Free devices
-
-
+THE FOUR-DAY WEEK
+In recent years, several companies around the world have experimented with a four-day working week, with employees working 32 hours instead of 40 while receiving the same pay. The results of these trials have been remarkable.
+A six-month trial involving 61 companies in the UK showed that 92% of participating organisations decided to continue with the shorter week after the trial ended. Productivity either stayed the same or improved in the majority of cases. Employees reported lower levels of stress, better sleep, and more time to spend with their families. Several CEOs described the trial as one of the most successful changes they had ever introduced.
+However, the four-day week is not without its critics. Some economists argue that the model only works in certain industries, such as technology and marketing, where output can be measured in projects rather than hours worked. In sectors like healthcare, retail, and manufacturing, reducing working hours is far more complicated.
+A further concern is whether productivity gains can be sustained over a longer period. During the trial, many employees made significant changes to their work habits — for example, by shortening meetings and avoiding non-essential tasks. Whether these new habits will become permanent remains to be seen.
+Supporters respond that the traditional five-day week was designed over a hundred years ago for factory work, and it may no longer suit the modern office. They point out that similar predictions of disaster were made when the two-day weekend was first introduced in the early 20th century.
+Whatever the outcome, the four-day week has already changed the conversation about work-life balance. More companies are expected to run their own trials in the next few years.
+41.41. In the UK trial, employees worked fewer hours for less pay.
+A) True
+B) False
+C) Not given
+42.42. More than 90% of UK trial companies continued with the shorter week.
+A) True
+B) False
+C) Not given
+43.43. All CEOs in the trial were extremely satisfied with the results.
+A) True
+B) False
+C) Not given
+44.44. Critics believe all industries benefit equally from the shorter week.
+A) True
+B) False
+C) Not given
+45.45. The trial in healthcare was particularly successful.
+A) True
+B) False
+C) Not given
+46.46. Some employees made their meetings shorter during the trial.
+A) True
+B) False
+C) Not given
+47.47. The five-day week was designed more than 100 years ago.
+A) True
+B) False
+C) Not given
+48.48. The two-day weekend was introduced in the 19th century.
+A) True
+B) False
+C) Not given
+49.49. More companies are expected to try the four-day week in future.
+A) True
+B) False
+C) Not given
+50.50. The trial proved that the four-day week will replace the five-day week.
+A) True
+B) False
+C) Not given
 Answer Key – Intermediate Level
-1. B
-2. B
-3. C
-4. A
-5. C
-6. A
+1. C
+2. C
+3. A
+4. B
+5. B
+6. B
 7. B
 8. B
 9. B
-10. D
+10. B
 11. B
 12. B
-13. B
-14. C
+13. A
+14. A
 15. B
-16. A
-17. B
+16. B
+17. C
 18. A
-19. B
+19. A
 20. A
 21. B
-22. B
-23. A
+22. A
+23. B
 24. A
-25. C
-26. B
-27. C
-28. D
-29. B
-30. A
+25. A
+26. A
+27. A
+28. A
+29. C
+30. B
+31. A
+32. A
+33. B
+34. B
+35. A
+36. A
+37. B
+38. A
+39. A
+40. B
+41. B
+42. A
+43. C
+44. B
+45. C
+46. A
+47. A
+48. B
+49. A
+50. C

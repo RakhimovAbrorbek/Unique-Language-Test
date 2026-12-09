@@ -4,177 +4,336 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Unique Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg: #fff;
-      --text: #111;
-      --border: #e5e5e5;
-      --hover-border: #111;
-      --badge: #888;
-      --span: #aaa;
-      --footer: #ccc;
+      --bg: #EEF3F8;
+      --surface: #ffffff;
+      --text: #1A2535;
+      --text-muted: #637282;
+      --text-light: #96A6B4;
+      --border: #DDE5EF;
+      --hover-bg: #F4F7FB;
+      --accent: #1A2535;
+      --accent-soft: rgba(26,37,53,0.04);
+      --nav-h: 54px;
     }
 
     .dark {
-      --bg: #111;
-      --text: #fff;
-      --border: #333;
-      --hover-border: #fff;
-      --badge: #aaa;
-      --span: #777;
-      --footer: #666;
+      --bg: #0D1117;
+      --surface: #1A2232;
+      --text: #DCE6F0;
+      --text-muted: #7A8A9A;
+      --text-light: #4A5A6A;
+      --border: #243040;
+      --hover-bg: #141B23;
+      --accent: #DCE6F0;
+      --accent-soft: rgba(255,255,255,0.05);
     }
+
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: 'Inter', system-ui, sans-serif;
       background: var(--bg);
       color: var(--text);
       min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 64px 20px 80px;
+      transition: background 0.2s, color 0.2s;
+      -webkit-font-smoothing: antialiased;
     }
 
-    header {
-      text-align: center;
-      margin-bottom: 56px;
-      position: relative;
-    }
-
-    header h1 {
-      font-size: clamp(1.8rem, 4vw, 2.6rem);
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      color: var(--text);
-    }
-
-    header p {
-      margin-top: 8px;
-      font-size: 0.95rem;
-      color: var(--badge);
-    }
-
-    .grid {
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: var(--nav-h);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      width: 100%;
-      max-width: 900px;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      padding: 0 20px;
+      transition: background 0.2s, border-color 0.2s;
     }
 
-    .card {
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+    .nav-brand {
       text-decoration: none;
-      color: inherit;
-      transition: border-color 0.15s, box-shadow 0.15s;
+      grid-column: 2;
     }
 
-    .card:hover {
-      border-color: var(--hover-border);
-      box-shadow: 0 4px 20px rgba(0,0,0,0.07);
-    }
-
-    .card .badge {
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--badge);
-    }
-
-    .card h2 {
-      font-size: 1.1rem;
+    .nav-name {
+      font-size: 0.88rem;
       font-weight: 600;
       color: var(--text);
+      letter-spacing: -0.01em;
+      white-space: nowrap;
     }
 
-    .card span {
-      font-size: 0.85rem;
-      color: var(--span);
-    }
-
-    footer {
-      margin-top: 72px;
-      font-size: 0.8rem;
-      color: var(--footer);
+    .nav-right {
+      display: flex;
+      justify-content: flex-end;
     }
 
     #themeToggle {
-      position: absolute;
-      top: 0;
-      right: 0;
-      background: none;
-      border: none;
-      font-size: 1.5rem;
+      width: 32px; height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-size: 0.9rem;
       cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: border-color 0.15s, transform 0.15s;
       color: var(--text);
+    }
+
+    #themeToggle:hover {
+      border-color: var(--accent);
+      transform: scale(1.08);
+    }
+
+    /* ── MAIN ── */
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 24px 56px;
+    }
+
+    /* ── HEADER ── */
+    .page-header {
+      margin-bottom: 28px;
+    }
+
+    .page-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .page-label-dot {
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .page-title {
+      font-size: clamp(1.6rem, 4vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .page-meta {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* ── LEVEL LIST ── */
+    .level-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    @media (max-width: 520px) {
+      .level-list { grid-template-columns: 1fr; }
+    }
+
+    .level-row {
+      display: flex;
+      flex-direction: column;
+      padding: 20px 22px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+      text-decoration: none;
+      color: inherit;
+      min-height: 130px;
+      transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+    }
+
+    .level-row:hover {
+      border-color: var(--text-light);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.07);
+      transform: translateY(-2px);
+    }
+
+    .lr-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .level-num {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-light);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.04em;
+    }
+
+    .level-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      flex: 1;
+      transition: color 0.15s;
+    }
+
+    .level-row:hover .level-name {
+      color: var(--accent);
+    }
+
+    .level-cefr {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      background: var(--hover-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px 8px;
+      align-self: flex-start;
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    .level-row:hover .level-cefr {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .level-arrow {
+      font-size: 1rem;
+      color: var(--text-light);
+      line-height: 1;
+      transition: transform 0.18s, color 0.18s;
+    }
+
+    .level-row:hover .level-arrow {
+      transform: translate(2px, -2px);
+      color: var(--accent);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.75rem;
+      color: var(--text-light);
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Unique Academy</h1>
-    <p>Select a level to begin your placement test</p>
-    <button id="themeToggle">🌙</button>
-  </header>
 
-  <div class="grid">
-    <a class="card" href="./tests/beginner.html">
-      <div class="badge">A1</div>
-      <h2>Beginner</h2>
-      <span>30 questions · Grammar, Vocabulary, Reading</span>
+  <nav>
+    <div></div>
+    <a class="nav-brand" href="#">
+      <span class="nav-name">Unique Academy</span>
     </a>
-    <a class="card" href="./tests/elementary.html">
-      <div class="badge">A2</div>
-      <h2>Elementary</h2>
-      <span>30 questions · Grammar, Vocabulary, Reading</span>
-    </a>
-    <a class="card" href="./tests/preintermediate.html">
-      <div class="badge">B1</div>
-      <h2>Pre-Intermediate</h2>
-      <span>30 questions · Grammar, Vocabulary, Reading</span>
-    </a>
-    <a class="card" href="./tests/intermediate.html">
-      <div class="badge">B1+ / B2</div>
-      <h2>Intermediate</h2>
-      <span>30 questions · Grammar, Vocabulary, Reading</span>
-    </a>
-    <a class="card" href="./tests/ieltsfoundation.html">
-      <div class="badge">IELTS</div>
-      <h2>IELTS Foundation</h2>
-      <span>30 questions · Grammar, Vocabulary, Reading</span>
-    </a>
-    <a class="card" href="./tests/ieltspractice.html">
-      <div class="badge">IELTS</div>
-      <h2>IELTS Practice</h2>
-      <span>30 questions · Grammar, Vocabulary, Reading</span>
-    </a>
-  </div>
+    <div class="nav-right">
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
 
-  
+  <main>
+    <div class="page-header">
+      <div class="page-label">
+        <span class="page-label-dot"></span>
+        Placement Test
+      </div>
+      <h1 class="page-title">Choose your level</h1>
+      <p class="page-meta">30 questions &nbsp;·&nbsp; ~15 min &nbsp;·&nbsp; Grammar, Vocabulary, Reading</p>
+    </div>
+
+    <div class="level-list">
+
+      <a class="level-row" href="./tests/beginner.html">
+        <div class="lr-top">
+          <span class="level-num">01</span>
+          <span class="level-arrow">↗</span>
+        </div>
+        <span class="level-name">Beginner</span>
+        <span class="level-cefr">A1</span>
+      </a>
+
+      <a class="level-row" href="./tests/elementary.html">
+        <div class="lr-top">
+          <span class="level-num">02</span>
+          <span class="level-arrow">↗</span>
+        </div>
+        <span class="level-name">Elementary</span>
+        <span class="level-cefr">A2</span>
+      </a>
+
+      <a class="level-row" href="./tests/preintermediate.html">
+        <div class="lr-top">
+          <span class="level-num">03</span>
+          <span class="level-arrow">↗</span>
+        </div>
+        <span class="level-name">Pre-Intermediate</span>
+        <span class="level-cefr">B1</span>
+      </a>
+
+      <a class="level-row" href="./tests/intermediate.html">
+        <div class="lr-top">
+          <span class="level-num">04</span>
+          <span class="level-arrow">↗</span>
+        </div>
+        <span class="level-name">Intermediate</span>
+        <span class="level-cefr">B1+ / B2</span>
+      </a>
+
+      <a class="level-row" href="./tests/ieltsfoundation.html">
+        <div class="lr-top">
+          <span class="level-num">05</span>
+          <span class="level-arrow">↗</span>
+        </div>
+        <span class="level-name">IELTS Foundation</span>
+        <span class="level-cefr">IELTS</span>
+      </a>
+
+      <a class="level-row" href="./tests/ieltspractice.html">
+        <div class="lr-top">
+          <span class="level-num">06</span>
+          <span class="level-arrow">↗</span>
+        </div>
+        <span class="level-name">IELTS Practice</span>
+        <span class="level-cefr">IELTS</span>
+      </a>
+
+    </div>
+
+    <footer>© <span id="yr"></span> Unique Academy</footer>
+  </main>
+
   <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
     const toggle = document.getElementById('themeToggle');
-    const body = document.body;
-    const savedTheme = localStorage.getItem('theme') || 'light';
-    if (savedTheme === 'dark') {
-      body.classList.add('dark');
-      toggle.textContent = '☀️';
-    } else {
-      toggle.textContent = '🌙';
-    }
+    const saved = localStorage.getItem('theme') || 'light';
+    if (saved === 'dark') { document.body.classList.add('dark'); toggle.textContent = '☀️'; }
     toggle.addEventListener('click', () => {
-      body.classList.toggle('dark');
-      const isDark = body.classList.contains('dark');
-      localStorage.setItem('theme', isDark ? 'dark' : 'light');
-      toggle.textContent = isDark ? '☀️' : '🌙';
+      document.body.classList.toggle('dark');
+      const dark = document.body.classList.contains('dark');
+      localStorage.setItem('theme', dark ? 'dark' : 'light');
+      toggle.textContent = dark ? '☀️' : '🌙';
     });
   </script>
 </body>
